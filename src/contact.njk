@@ -1,0 +1,22 @@
+---
+title: "Contact Us"
+layout: "base.njk"
+---
+
+<h1>Contact Us</h1>
+<p>Have a question? Fill out the form below.</p>
+
+<form name="contact" method="POST" data-netlify="true" action="/thanks/">
+  <p>
+    <label>Your Name: <input type="text" name="name" required /></label>
+  </p>
+  <p>
+    <label>Your Email: <input type="email" name="email" required /></label>
+  </p>
+  <p>
+    <label>Message: <textarea name="message" required></textarea></label>
+  </p>
+  <p>
+    <button type="submit">Send</button>
+  </p>
+</form>
